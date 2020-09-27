@@ -1,1 +1,1 @@
-Welcome to the darcula-code wiki!
+Welcome to the darcula-code wiki main wiki page!
